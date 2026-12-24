@@ -173,6 +173,74 @@ is safe according to the local protocol.
 
 </div>
 
+<div class="card" id="clinical-case">
+<h2>5. Interactive Clinical Case</h2>
+
+<p>
+A 22-year-old male patient presents to the ER with:
+</p>
+
+<ul>
+<li>Polyuria and polydipsia for 5 days.</li>
+<li>Vomiting and abdominal pain.</li>
+<li>Deep rapid breathing.</li>
+<li>Random blood glucose: 420 mg/dL.</li>
+<li>Blood pH: 7.15.</li>
+<li>HCO3: 10 mmol/L.</li>
+<li>Blood ketones: 5 mmol/L.</li>
+</ul>
+
+<hr>
+
+<h3>Question 1: What is the most likely diagnosis?</h3>
+
+<select id="q1">
+<option value="">Choose your answer</option>
+<option value="a">Hypoglycemia</option>
+<option value="b">Diabetic Ketoacidosis</option>
+<option value="c">Hyperosmolar Hyperglycemic State</option>
+</select>
+
+<h3>Question 2: What should be assessed before starting insulin?</h3>
+
+<select id="q2">
+<option value="">Choose your answer</option>
+<option value="a">Calcium</option>
+<option value="b">Potassium</option>
+<option value="c">Hemoglobin</option>
+</select>
+
+<h3>Question 3: What is the main acid-base disorder?</h3>
+
+<select id="q3">
+<option value="">Choose your answer</option>
+<option value="a">Metabolic acidosis</option>
+<option value="b">Metabolic alkalosis</option>
+<option value="c">Respiratory alkalosis</option>
+</select>
+
+<br><br>
+
+<button onclick="checkAnswers()">
+Submit Answers
+</button>
+
+<h3 id="result"></h3>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+
+  if(document.getElementById("q1").value === "b") score++;
+  if(document.getElementById("q2").value === "b") score++;
+  if(document.getElementById("q3").value === "a") score++;
+
+  document.getElementById("result").innerHTML =
+    "Your Score: " + score + " / 3";
+}
+</script>
+</div>
+
 <footer>
 <p>MedLearn © 2026 | Medical Education Platform</p>
 </footer>
