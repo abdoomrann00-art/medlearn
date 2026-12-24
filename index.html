@@ -4,145 +4,227 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MedLearn - Medical Education</title>
+
+<title>MedLearn | Medical Education Platform</title>
+
+<meta name="description" content="MedLearn - Medical education, clinical cases and interactive medical quizzes.">
 
 <style>
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   font-family: Arial, sans-serif;
-  background: #f3f7fb;
-  color: #193047;
+  background: #f4f7fb;
+  color: #203044;
+  line-height: 1.6;
 }
 
 header {
-  background: #073b65;
+  background: #102d46;
   color: white;
-  padding: 25px 7%;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
 }
 
-header h1 {
-  font-size: 30px;
-}
-
-header p {
-  margin-top: 8px;
-  color: #cce5f5;
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #42d6c5;
 }
 
 nav {
-  background: white;
-  padding: 17px 7%;
   display: flex;
-  gap: 20px;
   flex-wrap: wrap;
-  box-shadow: 0 2px 8px #ddd;
+  gap: 22px;
 }
 
 nav a {
+  color: white;
   text-decoration: none;
-  color: #07558a;
-  font-weight: bold;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #42d6c5;
 }
 
 .hero {
-  background: linear-gradient(135deg,#073b65,#119c9c);
+  background: linear-gradient(135deg,#102d46,#176b83);
   color: white;
+  padding: 75px 7%;
   text-align: center;
-  padding: 55px 20px;
 }
 
-.hero h2 {
-  font-size: 32px;
+.hero h1 {
+  font-size: 42px;
   margin-bottom: 15px;
 }
 
 .hero p {
-  line-height: 1.7;
+  font-size: 18px;
+  color: #d9eaf1;
+  max-width: 650px;
+  margin: auto;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #42d6c5;
+  color: #102d46;
+  padding: 13px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 .container {
-  padding: 35px 7%;
+  width: 86%;
+  max-width: 1150px;
+  margin: 45px auto;
 }
 
-.container h2 {
-  color: #073b65;
+.section-title {
   margin-bottom: 22px;
+  color: #123d5b;
+  font-size: 27px;
 }
 
-.search {
+.search-box {
+  margin: 25px 0;
+}
+
+.search-box input {
   width: 100%;
   padding: 15px;
-  border: 1px solid #ccd8e2;
-  border-radius: 10px;
+  border: 1px solid #d5e0e9;
+  border-radius: 9px;
   font-size: 16px;
-  margin-bottom: 25px;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #168b9b;
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 18px;
+  gap: 20px;
 }
 
 .card {
   background: white;
-  padding: 23px;
   border-radius: 12px;
-  box-shadow: 0 3px 12px #dce5ed;
+  padding: 24px;
+  box-shadow: 0 4px 15px #102d4610;
+  border: 1px solid #e8edf2;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px #102d4620;
 }
 
 .card h3 {
-  color: #087e91;
-  margin-bottom: 12px;
+  color: #126184;
+  margin-bottom: 10px;
 }
 
 .card p {
-  color: #536779;
-  line-height: 1.6;
+  color: #627286;
+  font-size: 14px;
+  margin-bottom: 17px;
 }
 
 .card a {
   display: inline-block;
-  margin-top: 15px;
-  color: #087e91;
+  color: #087e88;
   font-weight: bold;
   text-decoration: none;
 }
 
-.topics {
-  display: none;
+.card a:hover {
+  text-decoration: underline;
+}
+
+.featured {
+  border-top: 4px solid #42b9ad;
+}
+
+.icon {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e0f7f3;
+  color: #087d70;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.about {
   background: white;
-  padding: 22px;
-  margin-top: 12px;
-  border-radius: 10px;
-  line-height: 2;
-}
-
-.topics.show {
-  display: block;
-}
-
-.topics a {
-  display: block;
-  color: #07558a;
-  text-decoration: none;
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 40px;
 }
 
 footer {
-  background: #073b65;
+  background: #102d46;
   color: white;
-  padding: 25px;
   text-align: center;
-  line-height: 1.8;
+  padding: 30px 15px;
+  margin-top: 60px;
 }
 
-.hidden {
+footer p {
+  color: #c8d7e2;
+  font-size: 14px;
+}
+
+.empty {
   display: none;
+  text-align: center;
+  padding: 20px;
+  color: #627286;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .container {
+    width: 92%;
+  }
 }
 </style>
 </head>
@@ -150,186 +232,220 @@ footer {
 <body>
 
 <header>
-  <h1>MedLearn 🩺</h1>
-  <p>Your Medical Learning Platform</p>
+  <div class="logo">MedLearn.</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#departments">Departments</a>
+    <a href="#lessons">Lessons</a>
+    <a href="#about">About</a>
+  </nav>
 </header>
 
-<nav>
-  <a href="#home">Home</a>
-  <a href="#departments">Departments</a>
-  <a href="#cases">Clinical Cases</a>
-  <a href="#about">About</a>
-</nav>
-
 <section class="hero" id="home">
-  <h2>Welcome to MedLearn</h2>
+  <h1>Welcome to MedLearn</h1>
+
   <p>
-    Learn Medicine. Understand Diseases.
-    Improve Your Clinical Skills.
+    Your journey to clinical excellence starts here.
+    Learn medicine, explore clinical cases and improve
+    your medical knowledge.
   </p>
-  <p>Knowledge for Every Medical Student.</p>
+
+  <a href="#departments" class="hero-btn">
+    Explore Medical Departments
+  </a>
 </section>
 
-<section class="container" id="departments">
+<div class="container" id="departments">
 
-  <h2>Internal Medicine</h2>
+  <h2 class="section-title">Medical Departments</h2>
 
-<div class="card">
-  <h3>Diabetic Ketoacidosis (DKA)</h3>
-  <p>Learn diagnosis, clinical presentation and management of DKA.</p>
-  <a href="dka.html">Open DKA Lesson</a>
+  <div class="grid">
+
+    <div class="card">
+      <div class="icon">🩺</div>
+      <h3>Internal Medicine</h3>
+      <p>
+        Clinical medicine, diagnosis, investigations
+        and management.
+      </p>
+      <a href="#lessons">Explore Lessons →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔬</div>
+      <h3>Surgery</h3>
+      <p>
+        Surgical principles, emergency cases
+        and operative knowledge.
+      </p>
+      <a href="#coming-soon">Coming Soon →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">👶</div>
+      <h3>Pediatrics</h3>
+      <p>
+        Pediatric diseases, neonatal care
+        and clinical cases.
+      </p>
+      <a href="#coming-soon">Coming Soon →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤰</div>
+      <h3>Obstetrics & Gynecology</h3>
+      <p>
+        Obstetrics, gynecology and
+        women's healthcare.
+      </p>
+      <a href="#coming-soon">Coming Soon →</a>
+    </div>
+
+  </div>
 </div>
 
-  <input
-    class="search"
-    id="search"
-    type="search"
-    placeholder="Search medical topics..."
-    oninput="searchTopics()"
-  >
+<div class="container" id="lessons">
 
-  <div class="grid" id="medicalGrid">
+  <h2 class="section-title">Internal Medicine Lessons</h2>
 
-    <div class="card">
-      <h3>❤️ Cardiology</h3>
-      <p>Heart diseases and cardiovascular medicine.</p>
-      <a href="#" onclick="toggleTopics('cardiology');return false;">Explore Topics ↓</a>
-      <div class="topics" id="cardiology">
-        <a href="#about">Heart Failure</a>
-        <a href="#about">Acute Coronary Syndrome</a>
-        <a href="#about">Hypertension</a>
-        <a href="#about">Arrhythmias</a>
-        <a href="#about">Valvular Heart Disease</a>
-        <a href="#about">ECG Interpretation</a>
-      </div>
+  <div class="search-box">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search medical lessons..."
+      oninput="searchLessons()"
+    >
+  </div>
+
+  <div class="grid" id="lessonGrid">
+
+    <div class="card featured">
+      <span class="badge">Available Now</span>
+      <div class="icon">🩸</div>
+
+      <h3>Diabetic Ketoacidosis (DKA)</h3>
+
+      <p>
+        Learn DKA presentation, diagnosis,
+        investigations and management principles.
+      </p>
+
+      <a href="dka.html">Open DKA Lesson →</a>
     </div>
 
     <div class="card">
-      <h3>🩺 Gastroenterology</h3>
-      <p>Digestive system and liver diseases.</p>
-      <a href="#" onclick="toggleTopics('gastro');return false;">Explore Topics ↓</a>
-      <div class="topics" id="gastro">
-        <a href="#about">Upper GI Bleeding</a>
-        <a href="#about">Liver Cirrhosis</a>
-        <a href="#about">Hepatitis</a>
-        <a href="#about">Acute Pancreatitis</a>
-        <a href="#about">Inflammatory Bowel Disease</a>
-        <a href="#about">Peptic Ulcer Disease</a>
-      </div>
+      <span class="badge">Coming Soon</span>
+      <div class="icon">🫘</div>
+      <h3>Acute Kidney Injury</h3>
+      <p>AKI diagnosis and clinical management.</p>
+      <a href="#coming-soon">Coming Soon →</a>
     </div>
 
     <div class="card">
-      <h3>🫘 Nephrology</h3>
-      <p>Kidney diseases and electrolyte disorders.</p>
-      <a href="#" onclick="toggleTopics('renal');return false;">Explore Topics ↓</a>
-      <div class="topics" id="renal">
-        <a href="#about">Acute Kidney Injury</a>
-        <a href="#about">Chronic Kidney Disease</a>
-        <a href="#about">Dialysis Indications</a>
-        <a href="#about">Nephrotic Syndrome</a>
-        <a href="#about">Nephritic Syndrome</a>
-        <a href="#about">Electrolyte Disorders</a>
-      </div>
+      <span class="badge">Coming Soon</span>
+      <div class="icon">❤️</div>
+      <h3>Heart Failure</h3>
+      <p>Clinical presentation and management.</p>
+      <a href="#coming-soon">Coming Soon →</a>
     </div>
 
     <div class="card">
-      <h3>🧬 Endocrinology</h3>
-      <p>Hormones and metabolic disorders.</p>
-      <a href="#" onclick="toggleTopics('endo');return false;">Explore Topics ↓</a>
-      <div class="topics" id="endo">
-        <a href="#about">Diabetes Mellitus</a>
-        <a href="#about">Diabetic Ketoacidosis</a>
-        <a href="#about">Hypoglycemia</a>
-        <a href="#about">Thyroid Diseases</a>
-        <a href="#about">Adrenal Disorders</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>🫁 Respiratory Medicine</h3>
-      <p>Lung diseases and respiratory emergencies.</p>
-      <a href="#" onclick="toggleTopics('resp');return false;">Explore Topics ↓</a>
-      <div class="topics" id="resp">
-        <a href="#about">Pneumonia</a>
-        <a href="#about">COPD</a>
-        <a href="#about">Bronchial Asthma</a>
-        <a href="#about">Pulmonary Embolism</a>
-        <a href="#about">Respiratory Failure</a>
-        <a href="#about">ABG Interpretation</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3>🩸 Hematology</h3>
-      <p>Blood disorders and hematological diseases.</p>
-      <a href="#" onclick="toggleTopics('hemo');return false;">Explore Topics ↓</a>
-      <div class="topics" id="hemo">
-        <a href="#about">Iron Deficiency Anemia</a>
-        <a href="#about">Thalassemia</a>
-        <a href="#about">ITP</a>
-        <a href="#about">Leukemia</a>
-        <a href="#about">Coagulation Disorders</a>
-      </div>
+      <span class="badge">Coming Soon</span>
+      <div class="icon">🫁</div>
+      <h3>Pneumonia</h3>
+      <p>Diagnosis, investigations and treatment.</p>
+      <a href="#coming-soon">Coming Soon →</a>
     </div>
 
   </div>
-</section>
 
-<section class="container" id="cases">
-  <h2>Clinical Learning</h2>
+  <p class="empty" id="emptyMessage">
+    No matching lessons found.
+  </p>
+
+</div>
+
+<div class="container" id="coming-soon">
+  <h2 class="section-title">More Learning Resources</h2>
+
   <div class="grid">
-    <div class="card">
-      <h3>Clinical Cases</h3>
-      <p>Practice clinical reasoning through patient scenarios.</p>
-    </div>
-    <div class="card">
-      <h3>MCQ Exams</h3>
-      <p>Test your medical knowledge with exam questions.</p>
-    </div>
-    <div class="card">
-      <h3>Emergency & ICU</h3>
-      <p>Study emergency assessment and critical care.</p>
-    </div>
-    <div class="card">
-      <h3>Medical Calculators</h3>
-      <p>Explore useful clinical calculation tools.</p>
-    </div>
-  </div>
-</section>
 
-<section class="container" id="about">
-  <h2>About MedLearn</h2>
-  <p>
-    MedLearn is an educational platform for medical
-    students and healthcare learners.
-  </p>
-  <p style="margin-top:12px;color:#536779">
-    Medical content is for educational purposes only
-    and does not replace professional clinical judgment.
-  </p>
-</section>
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3>Clinical Cases</h3>
+      <p>Practice real-world medical scenarios.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📝</div>
+      <h3>MCQ Questions</h3>
+      <p>Test your knowledge with medical quizzes.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏥</div>
+      <h3>ER & ICU Protocols</h3>
+      <p>Learn structured emergency management.</p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="about">
+  <div class="about">
+    <h2 class="section-title">About MedLearn</h2>
+
+    <p>
+      MedLearn is an educational platform designed
+      to help medical students develop clinical
+      knowledge and improve their understanding
+      of medical practice.
+    </p>
+
+    <br>
+
+    <p>
+      Educational content is intended for learning
+      purposes and does not replace clinical judgment
+      or official medical guidelines.
+    </p>
+  </div>
+</div>
 
 <footer>
-  <h3>MedLearn 🩺</h3>
+  <h2>MedLearn.</h2>
   <p>Medical Education Platform</p>
-  <p>© 2026 MedLearn. All Rights Reserved.</p>
+  <p>© 2026 MedLearn. All rights reserved.</p>
 </footer>
 
 <script>
-function toggleTopics(id) {
-  document.getElementById(id).classList.toggle("show");
-}
+function searchLessons() {
 
-function searchTopics() {
-  let value = document.getElementById("search").value.toLowerCase();
-  let cards = document.querySelectorAll("#medicalGrid .card");
+  const input = document.getElementById("searchInput");
+  const filter = input.value.toLowerCase();
 
-  cards.forEach(card => {
-    card.classList.toggle(
-      "hidden",
-      !card.innerText.toLowerCase().includes(value)
-    );
+  const cards = document.querySelectorAll(
+    "#lessonGrid .card"
+  );
+
+  let visible = 0;
+
+  cards.forEach(function(card) {
+
+    const content = card.innerText.toLowerCase();
+
+    if(content.includes(filter)) {
+      card.style.display = "";
+      visible++;
+    } else {
+      card.style.display = "none";
+    }
+
   });
+
+  document.getElementById("emptyMessage").style.display =
+    visible === 0 ? "block" : "none";
 }
 </script>
 
