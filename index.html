@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedLearn | Medical Education</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #193047;
+}
+
+header {
+  background: #073b65;
+  color: white;
+  padding: 25px 8%;
+}
+
+header h1 {
+  font-size: 30px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #cce5f5;
+}
+
+nav {
+  background: #ffffff;
+  padding: 16px 8%;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+  color: #07558a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg,#07558a,#16a6a1);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.container {
+  padding: 40px 8%;
+}
+
+.container h2 {
+  margin-bottom: 25px;
+  color: #073b65;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #dce5ed;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #087e91;
+  margin-bottom: 12px;
+}
+
+.card p {
+  line-height: 1.6;
+  color: #536779;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #087e91;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background: #073b65;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MedLearn</h1>
+  <p>Your Medical Learning Platform</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#departments">Departments</a>
+  <a href="#cases">Clinical Cases</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to MedLearn</h2>
+  <p>
+    Learn Medicine. Understand Diseases.
+    Improve Your Clinical Skills.
+  </p>
+</section>
+
+<section class="container" id="departments">
+  <h2>Medical Departments</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Internal Medicine</h3>
+      <p>Learn cardiology, gastroenterology, nephrology and more.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+    <div class="card">
+      <h3>Surgery</h3>
+      <p>Study surgical principles, operations and clinical approaches.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+    <div class="card">
+      <h3>Pediatrics</h3>
+      <p>Understand childhood diseases and neonatal medicine.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+    <div class="card">
+      <h3>Obstetrics & Gynecology</h3>
+      <p>Study pregnancy, labor, CTG and gynecological conditions.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+    <div class="card">
+      <h3>Emergency & ICU</h3>
+      <p>Learn emergency assessment and critical care principles.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+    <div class="card">
+      <h3>ECG Learning</h3>
+      <p>Understand ECG interpretation step by step.</p>
+      <a href="#cases">Explore →</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="cases">
+  <h2>Clinical Cases</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Case-Based Learning</h3>
+      <p>Practice clinical thinking through medical scenarios.</p>
+    </div>
+
+    <div class="card">
+      <h3>Medical Questions</h3>
+      <p>Review important medical questions and exam topics.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="about">
+  <h2>About MedLearn</h2>
+  <p>
+    MedLearn is an educational platform designed
+    to help medical students improve their knowledge
+    and clinical skills.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 MedLearn - Medical Education Platform</p>
+  <p>For educational purposes only.</p>
+</footer>
+
+</body>
+</html>
